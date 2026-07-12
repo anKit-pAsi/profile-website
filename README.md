@@ -1,7 +1,7 @@
 # Portfolio Website
 
 ## About
-Ye mera pehla Portfolio Website project hai jo maine HTML aur CSS ka use karke banaya hai.
+Ye mera Portfolio Website project hai jo maine HTML aur CSS ka use karke banaya hai.
 
 ## Features
 - Navbar
@@ -17,7 +17,7 @@ Ye mera pehla Portfolio Website project hai jo maine HTML aur CSS ka use karke b
 - CSS3
 
 ## Screenshot 
-![Portfolio-Website] (profile-screenshot.png)
+![portfolio-website](profile-screenshot.png)
 
 ## Author
 Ankit Paswan
